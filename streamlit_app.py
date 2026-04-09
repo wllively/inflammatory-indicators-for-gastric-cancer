@@ -358,7 +358,7 @@ settings, input_keys = load_setting()
 model = get_model()
 scaler = get_scaler()
 
-st.header("RSF-based postoperative survival prediction model for colorectal cancer")
+st.header("RSF-based postoperative survival prediction model for gastric cancer")
 st.markdown(
     """
     <p style="font-size:30px;">
